@@ -13,6 +13,27 @@
   <link rel="stylesheet" href="auth.css">
   <link rel="stylesheet" href="testimonials.css">
 </head>
+<script>
+  window.addEventListener('DOMContentLoaded', function () {
+    const params = new URLSearchParams(window.location.search);
+    const status = params.get('status');
+
+    if (status === 'success') {
+      alert("✅ Votre message a été envoyé avec succès !");
+    } else if (status === 'error') {
+      alert("❌ Une erreur est survenue lors de l'envoi du message.");
+    }
+
+    // Nettoie l'URL (retire ?status=...)
+    if (status) {
+      window.history.replaceState({}, document.title, window.location.pathname);
+    }
+
+    // Réinitialise le formulaire s'il existe
+    const form = document.getElementById('contact-form');
+    if (form) form.reset();
+  });
+</script>
 <body>
 
   <!-- Top Bar: Horaires et Contact -->
@@ -345,22 +366,22 @@
       <div class="row g-4">
         <!-- Formulaire -->
         <div class="col-md-6">
-          <form id="contact-form">
+          <form id="contact-form" method="POST" action="send_mail.php">
             <div class="mb-3">
               <label for="name" class="form-label">Nom & Prénom</label>
-              <input type="text" class="form-control" id="name" placeholder="Votre nom" required>
+              <input type="text" class="form-control" id="name" name="name" placeholder="Votre nom" required>
             </div>
             <div class="mb-3">
               <label for="email" class="form-label">Adresse e-mail</label>
-              <input type="email" class="form-control" id="email" placeholder="Votre e-mail" required>
+              <input type="email" class="form-control" id="email" name="email" placeholder="Votre e-mail" required>
             </div>
             <div class="mb-3">
               <label for="subject" class="form-label">Objet</label>
-              <input type="text" class="form-control" id="subject" placeholder="Objet du message">
+              <input type="text" class="form-control" id="subject" id="subject" placeholder="Objet du message">
             </div>
             <div class="mb-3">
               <label for="message" class="form-label">Message</label>
-              <textarea class="form-control" id="message" rows="6" placeholder="Votre message..." required></textarea>
+              <textarea class="form-control" id="message" name="message" rows="6" placeholder="Votre message..." required></textarea>
             </div>
             <button type="submit" class="btn btn-primary">Envoyer</button>
           </form>
