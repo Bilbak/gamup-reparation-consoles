@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos Services de Réparation - Gamup</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="services.css">
+</head>
+<body>
+    <div class="top-bar">
+        <span>Ouvert du lundi au samedi de 10h00 à 18h00</span>
+        <span>+33 01.42.54.36.29</span>
+    </div>
+
+    <header>
+        <div class="container d-flex align-items-center justify-content-between py-4">
+            <a href="#" class="navbar-brand">
+                <img src="images/logo-removebg-preview (1).png" alt="Gamup">
+            </a>
+            <div class="search-bar">
+                <input type="search" placeholder="Rechercher un produit..." aria-label="Rechercher">
+                <button type="submit"><i class="bi bi-search"></i></button>
+            </div>
+            <div class="nav-icons">
+                <a href="#espace-client" class="nav-link"><i class="bi bi-person"></i></a>
+                <a href="#contact" class="nav-link"><i class="bi bi-envelope"></i></a>
+                <a href="#panier" class="icon-badge"><i class="bi bi-cart-fill"></i><span class="badge">0</span></a>
+            </div>
+        </div>
+    </header>
+
+    <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                    aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" id="servicesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Nos Services
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="servicesDropdown">
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-phone me-2"></i>Réparation Smartphones</a></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-laptop me-2"></i>Réparation PC</a></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-tablet me-2"></i>Réparation Tablettes</a></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-controller me-2"></i>Réparation Consoles</a></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-laptop me-2"></i>Réparation Macbook</a></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-display me-2"></i>Réparation iMac</a></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-tools me-2"></i>Configuration PC</a></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-hdd me-2"></i>Récupération de données</a></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-shield-check me-2"></i>Films de protection</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="#modification">Modification</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#reconditionnes">Reconditionnés</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#rachat">Rachat</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#actualites">Actualités</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-lg-3 sidebar-filters">
+                <div class="filters-wrapper">
+                    <h3 class="filters-title">Filtres</h3>
+                    
+                    <div class="filter-group">
+                        <h4>Type d'appareil</h4>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" value="ps5" id="filterPS5">
+                            <label class="form-check-label" for="filterPS5">PS5</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" value="switch" id="filterSwitch">
+                            <label class="form-check-label" for="filterSwitch">Nintendo Switch</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" value="xbox" id="filterXbox">
+                            <label class="form-check-label" for="filterXbox">Xbox Series</label>
+                        </div>
+                    </div>
+
+                    <div class="filter-group">
+                        <h4>Type de réparation</h4>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" value="hdmi" id="filterHDMI">
+                            <label class="form-check-label" for="filterHDMI">Port HDMI</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" value="alimentation" id="filterAlimentation">
+                            <label class="form-check-label" for="filterAlimentation">Alimentation</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" value="lecteur" id="filterLecteur">
+                            <label class="form-check-label" for="filterLecteur">Lecteur/Lentille</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" value="ventilateur" id="filterVentilateur">
+                            <label class="form-check-label" for="filterVentilateur">Ventilateur</label>
+                        </div>
+                    </div>
+
+                    <div class="filter-group">
+                        <h4>Prix</h4>
+                        <div class="price-range">
+                            <input type="range" class="form-range" id="priceRange" min="0" max="200" step="10">
+                            <div class="price-inputs">
+                                <div class="input-group">
+                                    <span class="input-group-text">€</span>
+                                    <input type="number" class="form-control" id="minPrice" placeholder="Min">
+                                </div>
+                                <div class="input-group">
+                                    <span class="input-group-text">€</span>
+                                    <input type="number" class="form-control" id="maxPrice" placeholder="Max">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="filter-group">
+                        <h4>Disponibilité</h4>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" value="express" id="filterExpress">
+                            <label class="form-check-label" for="filterExpress">Réparation Express</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" value="stock" id="filterStock">
+                            <label class="form-check-label" for="filterStock">Pièces en stock</label>
+                        </div>
+                    </div>
+
+                    <div class="filter-buttons">
+                        <button class="btn btn-primary w-100 mb-2">Appliquer les filtres</button>
+                        <button class="btn btn-outline-secondary w-100">Réinitialiser</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-9">
+                <section id="services-list" class="py-4">
+                    <div class="services-header d-flex justify-content-between align-items-center mb-4">
+                        <h2>Nos Services de Réparation</h2>
+                        <div class="sort-options">
+                            <select class="form-select">
+                                <option value="popular">Les plus populaires</option>
+                                <option value="price-asc">Prix croissant</option>
+                                <option value="price-desc">Prix décroissant</option>
+                                <option value="new">Nouveautés</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="row g-4">
+                        <div class="col-md-6 col-lg-4" data-aos="fade-up">
+                            <div class="service-card">
+                                <div class="service-card-image">
+                                    <img src="images/services/reparation-hdmi-ps5-paris.jpg" alt="Réparation HDMI PS5">
+                                    <div class="service-overlay">
+                                        <a href="#" class="btn btn-light">En savoir plus</a>
+                                    </div>
+                                </div>
+                                <div class="service-card-body">
+                                    <h3>Réparation HDMI PS5</h3>
+                                    <p>Remplacement professionnel du port HDMI de votre PS5</p>
+                                    <div class="service-price">
+                                        <span class="price">84,99 €</span>
+                                        <button class="btn btn-primary">Ajouter au panier</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                            <div class="service-card">
+                                <div class="service-card-image">
+                                    <img src="images/services/reparation-lentille.jpg" alt="Réparation lentille PS5">
+                                    <div class="service-overlay">
+                                        <a href="#" class="btn btn-light">En savoir plus</a>
+                                    </div>
+                                </div>
+                                <div class="service-card-body">
+                                    <h3>Réparation Lentille PS5</h3>
+                                    <p>Remplacement de la lentille pour une lecture optimale</p>
+                                    <div class="service-price">
+                                        <span class="price">79,99 €</span>
+                                        <button class="btn btn-primary">Ajouter au panier</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                            <div class="service-card">
+                                <div class="service-card-image">
+                                    <img src="images/services/reparation-alimentation-ps5-paris.jpg" alt="Réparation alimentation PS5">
+                                    <div class="service-overlay">
+                                        <a href="#" class="btn btn-light">En savoir plus</a>
+                                    </div>
+                                </div>
+                                <div class="service-card-body">
+                                    <h3>Réparation Alimentation PS5</h3>
+                                    <p>Diagnostic et réparation des problèmes d'alimentation</p>
+                                    <div class="service-price">
+                                        <span class="price">139,99 €</span>
+                                        <button class="btn btn-primary">Ajouter au panier</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 col-lg-4" data-aos="fade-up">
+                            <div class="service-card">
+                                <div class="service-card-image">
+                                    <img src="images/services/reparation-drift-manette-ps5-a-paris-joysticks-gulikit-tmr-officiels-one-repar.jpg" alt="Réparation Drift Manette PS5">
+                                    <div class="service-overlay">
+                                        <a href="#" class="btn btn-light">En savoir plus</a>
+                                    </div>
+                                </div>
+                                <div class="service-card-body">
+                                    <h3>Réparation Drift Manette PS5</h3>
+                                    <p>Correction du drift des joysticks de votre manette</p>
+                                    <div class="service-price">
+                                        <span class="price">24,99 €</span>
+                                        <button class="btn btn-primary">Ajouter au panier</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                            <div class="service-card">
+                                <div class="service-card-image">
+                                    <img src="images/services/reparation-drift-scuf-ps5-paris.jpg" alt="Réparation Drift Scuf PS5">
+                                    <div class="service-overlay">
+                                        <a href="#" class="btn btn-light">En savoir plus</a>
+                                    </div>
+                                </div>
+                                <div class="service-card-body">
+                                    <h3>Réparation Drift Scuf PS5</h3>
+                                    <p>Correction du drift des joysticks de votre manettz</p>
+                                    <div class="service-price">
+                                        <span class="price">59,99 €</span>
+                                        <button class="btn btn-primary">Ajouter au panier</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                            <div class="service-card">
+                                <div class="service-card-image">
+                                    <img src="images/services/nettoyage-metal-liquide-ps5-paris.jpg" alt="Nettoyage + metal liquide PS5">
+                                    <div class="service-overlay">
+                                        <a href="#" class="btn btn-light">En savoir plus</a>
+                                    </div>
+                                </div>
+                                <div class="service-card-body">
+                                    <h3>Nettoyage + metal liquide PS5</h3>
+                                    <p>Nettoyage complet de votre PS5</p>
+                                    <div class="service-price">
+                                        <span class="price">69,00 €</span>
+                                        <button class="btn btn-primary">Ajouter au panier</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 col-lg-4" data-aos="fade-up">
+                            <div class="service-card">
+                                <div class="service-card-image">
+                                    <img src="images/services/reparation-port-ethernet-rj45-ps5-paris.jpg" alt="Réparation Port Ethernet RJ45 PS5">
+                                    <div class="service-overlay">
+                                        <a href="#" class="btn btn-light">En savoir plus</a>
+                                    </div>
+                                </div>
+                                <div class="service-card-body">
+                                    <h3>Réparation Port Ethernet RJ45 PS5</h3>
+                                    <p>Réparation et rétablissement de votre port Ethernet</p>
+                                    <div class="service-price">
+                                        <span class="price">89,99 €</span>
+                                        <button class="btn btn-primary">Ajouter au panier</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                            <div class="service-card">
+                                <div class="service-card-image">
+                                    <img src="images/services/reparation-drift-manette-ps5-a-paris-joysticks-gulikit-tmr-officiels-one-repar.jpg" alt="Réparation Drift Manette PS5 - Joysticks GuliKit TMR Officiels">
+                                    <div class="service-overlay">
+                                        <a href="#" class="btn btn-light">En savoir plus</a>
+                                    </div>
+                                </div>
+                                <div class="service-card-body">
+                                    <h3>Réparation Drift Manette PS5 - Joysticks GuliKit TMR Officiels</h3>
+                                    <p>Correction du drift des joysticks GuliKit de votre manette</p>
+                                    <div class="service-price">
+                                        <span class="price">69,00 €</span>
+                                        <button class="btn btn-primary">Ajouter au panier</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                            <div class="service-card">
+                                <div class="service-card-image">
+                                    <img src="images/services/reparation-joy-con-switch-paris.jpg" alt="Réparation Manette JoyCon Switch">
+                                    <div class="service-overlay">
+                                        <a href="#" class="btn btn-light">En savoir plus</a>
+                                    </div>
+                                </div>
+                                <div class="service-card-body">
+                                    <h3>Réparation Manette JoyCon Switch</h3>
+                                    <p>Réparation de votre manette JoyCon</p>
+                                    <div class="service-price">
+                                        <span class="price">15,00 €</span>
+                                        <button class="btn btn-primary">Ajouter au panier</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                            <div class="service-card">
+                                <div class="service-card-image">
+                                    <img src="images/services/reparation-ecran-lcd-nintendo-switch-paris.jpg" alt="Réparation écran lcd nintendo switch">
+                                    <div class="service-overlay">
+                                        <a href="#" class="btn btn-light">En savoir plus</a>
+                                    </div>
+                                </div>
+                                <div class="service-card-body">
+                                    <h3>Réparation écran lcd nintendo switch</h3>
+                                    <p>Réparation de votre écran LCD de votre Switch</p>
+                                    <div class="service-price">
+                                        <span class="price">69,00 €</span>
+                                        <button class="btn btn-primary">Ajouter au panier</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                            <div class="service-card">
+                                <div class="service-card-image">
+                                    <img src="images/services/reparation-connecteur-de-charge-nintendo-switch-paris.jpg" alt="Réparation Connecteur de Charge USB-C Nintendo Switch">
+                                    <div class="service-overlay">
+                                        <a href="#" class="btn btn-light">En savoir plus</a>
+                                    </div>
+                                </div>
+                                <div class="service-card-body">
+                                    <h3>Réparation Connecteur de Charge USB-C Nintendo Switch</h3>
+                                    <p>Rétablissement de la capacité de charge du port USB-C</p>
+                                    <div class="service-price">
+                                        <span class="price">59,00 €</span>
+                                        <button class="btn btn-primary">Ajouter au panier</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                            <div class="service-card">
+                                <div class="service-card-image">
+                                    <img src="images/services/reparation-lecteur-micro-sd-nintendo-switch-paris.jpg" alt="Réparation lecteur micro sd Nintendo Switch">
+                                    <div class="service-overlay">
+                                        <a href="#" class="btn btn-light">En savoir plus</a>
+                                    </div>
+                                </div>
+                                <div class="service-card-body">
+                                    <h3>Réparation lecteur micro sd Nintendo Switch</h3>
+                                    <p>Restauration de la lecture des cartes de votre Nintendo Switch</p>
+                                    <div class="service-price">
+                                        <span class="price">24,99 €</span>
+                                        <button class="btn btn-primary">Ajouter au panier</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <section class="why-choose-us py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5" data-aos="fade-up">Pourquoi Nous Choisir ?</h2>
+            <div class="row g-4">
+                <div class="col-md-4" data-aos="fade-up">
+                    <div class="feature-card text-center">
+                        <i class="bi bi-clock-history display-4 text-primary mb-3"></i>
+                        <h3>Intervention Rapide</h3>
+                        <p>Réparation sans rendez-vous avec des délais optimisés</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-card text-center">
+                        <i class="bi bi-shield-check display-4 text-primary mb-3"></i>
+                        <h3>Garantie 6 Mois</h3>
+                        <p>Toutes nos réparations sont garanties 6 mois</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-card text-center">
+                        <i class="bi bi-trophy display-4 text-primary mb-3"></i>
+                        <h3>Experts Certifiés</h3>
+                        <p>Techniciens expérimentés et matériel professionnel</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq py-5">
+        <div class="container">
+            <h2 class="text-center mb-5" data-aos="fade-up">Questions Fréquentes</h2>
+            <div class="accordion" id="faqAccordion">
+                <div class="accordion-item" data-aos="fade-up">
+                    <h3 class="accordion-header">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                            Combien de temps dure une réparation ?
+                        </button>
+                    </h3>
+                    <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            La durée de réparation varie selon le type d'intervention. En général, les réparations courantes sont effectuées dans la journée.
+                        </div>
+                    </div>
+                </div>
+                </div>
+        </div>
+    </section>
+
+    <footer>
+        </footer>
+
+    <div class="modal fade" id="serviceModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header border-0">
+                    <h5 class="modal-title">Détails du service</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <img src="" alt="" class="img-fluid rounded-3 modal-img">
+                        </div>
+                        <div class="col-md-6">
+                            <h3 class="modal-service-title"></h3>
+                            <p class="modal-service-description"></p>
+                            <div class="modal-service-features">
+                                <h4>Ce service inclut :</h4>
+                                <ul class="feature-list">
+                                    <li><i class="bi bi-check-circle-fill text-primary"></i> Diagnostic complet</li>
+                                    <li><i class="bi bi-check-circle-fill text-primary"></i> Pièces d'origine</li>
+                                    <li><i class="bi bi-check-circle-fill text-primary"></i> Garantie 6 mois</li>
+                                    <li><i class="bi bi-check-circle-fill text-primary"></i> Service express</li>
+                                </ul>
+                            </div>
+                            <div class="modal-price-section d-flex align-items-center justify-content-between">
+                                <span class="modal-price"></span>
+                                <div class="modal-buttons">
+                                    <a href="#" class="btn btn-outline-primary me-2 more-info-btn">Plus de détails</a>
+                                    <button class="btn btn-primary">Ajouter au panier</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="contactModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header border-0">
+                    <h5 class="modal-title">Contactez-nous</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="contactForm">
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Nom & Prénom</label>
+                            <input type="text" class="form-control" id="name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea class="form-control" id="message" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Envoyer</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            offset: 100,
+            once: true
+        });
+
+        // Gestionnaire pour les boutons "En savoir plus"
+        document.querySelectorAll('.service-overlay .btn').forEach(btn => {
+            btn.addEventListener('click', function(e) {
+                e.preventDefault();
+                const card = this.closest('.service-card');
+                const serviceTitle = card.querySelector('h3').textContent;
+                const serviceDescription = card.querySelector('.service-card-body p').textContent;
+                const servicePrice = card.querySelector('.price').textContent;
+                const serviceImage = card.querySelector('.service-card-image img').src;
+
+                const modal = new bootstrap.Modal(document.getElementById('serviceModal'));
+                
+                // Mise à jour du contenu du modal
+                const modalImg = document.querySelector('.modal-img');
+                const modalTitle = document.querySelector('.modal-service-title');
+                const modalDescription = document.querySelector('.modal-service-description');
+                const modalPrice = document.querySelector('.modal-price');
+                const moreInfoBtn = document.querySelector('.more-info-btn');
+                
+                modalImg.src = serviceImage;
+                modalTitle.textContent = serviceTitle;
+                modalDescription.textContent = serviceDescription;
+                modalPrice.textContent = servicePrice;
+
+                // Set the href for "En savoir plus" button in the modal
+                moreInfoBtn.href = `details_services.php?title=${encodeURIComponent(serviceTitle)}&description=${encodeURIComponent(serviceDescription)}&price=${encodeURIComponent(servicePrice)}&image=${encodeURIComponent(serviceImage)}`;
+                
+                modal.show();
+            });
+        });
+
+        // Gestionnaire pour le bouton "Nous contacter"
+        document.querySelector('a[href="#contact"]').addEventListener('click', function(e) {
+            e.preventDefault();
+            const modal = new bootstrap.Modal(document.getElementById('contactModal'));
+            modal.show();
+        });
+
+        // Gestionnaire pour l'envoi du formulaire de contact
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            // Ici, vous pouvez ajouter la logique d'envoi du formulaire
+            alert('Message envoyé avec succès !');
+            bootstrap.Modal.getInstance(document.getElementById('contactModal')).hide();
+        });
+
+        // Price Range Slider functionality
+        const priceRange = document.getElementById('priceRange');
+        const minPriceInput = document.getElementById('minPrice');
+        const maxPriceInput = document.getElementById('maxPrice');
+
+        priceRange.addEventListener('input', function() {
+            minPriceInput.value = this.value;
+            maxPriceInput.value = this.max; // You might want to adjust this based on your design for max price
+        });
+
+        minPriceInput.addEventListener('input', function() {
+            priceRange.value = this.value;
+        });
+
+        maxPriceInput.addEventListener('input', function() {
+            // This would typically involve adjusting the max range of the slider or just reflecting the input
+            // For now, it simply updates the maxPriceInput.
+        });
+    </script>
+</body>
+</html>
