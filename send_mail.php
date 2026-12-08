@@ -11,6 +11,12 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     $email   = isset($_POST['email']) ? $_POST['email'] : '';
     $subject = isset($_POST['subject']) ? $_POST['subject'] : 'Formulaire de contact';
     $message = isset($_POST['message']) ? $_POST['message'] : '';
+
+    if (!filter_var($email, FILTER_VALIDATE_EMAIL) || trim($message) === '') {
+        header("Location: index.html?status=error");
+        exit;
+    }
+
     $mail = new PHPMailer(true);
 
     try {
@@ -18,14 +24,18 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
         $mail->isSMTP();
         $mail->Host       = 'smtp.gmail.com';
         $mail->SMTPAuth   = true;
-        $mail->Username   = 'exemple@gmail.com'; // Remplacez par un adresse gmail sure qui fera l'intermédiaire entre l'émetteur et le récepteur
-        $mail->Password   = 'XXXXXXXXXXX'; // A générer à l'aide de: https://myaccount.google.com/apppasswords
+        // Identifiants lus dans les variables d'environnement : jamais en clair dans le code
+        // SMTP_PASS = mot de passe d'application Gmail (https://myaccount.google.com/apppasswords)
+        $mail->Username   = getenv('SMTP_USER');
+        $mail->Password   = getenv('SMTP_PASS');
         $mail->SMTPSecure = 'tls';
         $mail->Port       = 587;
 
         // Informations du mail
-        $mail->setFrom($email, $name);
-        $mail->addAddress('contact@gamup.fr'); // Destinataire final
+        $mail->CharSet = 'UTF-8';
+        $mail->setFrom(getenv('SMTP_USER'), 'Formulaire Gamup');
+        $mail->addReplyTo($email, $name);
+        $mail->addAddress(getenv('CONTACT_TO') ?: 'contact@gamup.fr'); // Destinataire final
 
         $mail->Subject = $subject;
         $mail->Body    = "Nom: $name\nEmail: $email\n\nMessage:\n$message";
